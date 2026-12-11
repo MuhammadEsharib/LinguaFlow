@@ -1,5 +1,8 @@
 FROM node:22-alpine
 
+# Install libc6-compat and curl required for Bun on Alpine
+RUN apk add --no-cache libc6-compat curl bash
+
 WORKDIR /app
 
 COPY package.json bun.lock ./
