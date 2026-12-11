@@ -1,0 +1,1 @@
+Build the app complete and make it proper functional with proper base. You can hotlink images from the html

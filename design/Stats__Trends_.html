@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stats (Trends) — LinguaFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca48e90ce635225===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006E63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#91F9E9',
+        'on-primary-container': '#00201C',
+        'secondary-container': '#C3EDE5',
+        'on-secondary-container': '#0B201C',
+        'tertiary': '#3B6381',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#CBE5FF',
+        'on-tertiary-container': '#001E30',
+        'surface': '#EEFDFA',
+        'surface-container-low': '#E8F7F4',
+        'surface-container': '#E2F2EF',
+        'surface-container-high': '#DCECE9',
+        'surface-container-highest': '#D6E6E3',
+        'on-surface': '#131E1C',
+        'on-surface-variant': '#3A4B48',
+        'outline': '#6E7F7B',
+        'outline-variant': '#B8CCC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-sm-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.05, 0.7, 0.1, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 0.8, 0.15)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col">
+    <!-- App Bar: Large bold title top left + two icon actions -->
+    <header class="sticky top-0 z-20 bg-surface px-4 py-3 flex items-center justify-between border-b border-outline-variant/40">
+      <h1 class="font-headline text-headline-md font-bold text-on-surface" data-design-text-token="headline-md">Stats</h1>
+      <div class="flex items-center gap-1">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Streak" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface-variant hover:bg-surface-container">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">local_fire_department</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface-variant hover:bg-surface-container">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">notifications</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-4 pt-4 pb-24 flex flex-col gap-5">
+      <!-- 1. Status Card -->
+      <article class="rounded-md bg-surface-container p-4 flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Proficiency Milestone</span>
+        <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Spanish Level 3 Mastery</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Curriculum progress across 50 units</p>
+        <div class="flex items-center justify-between pt-1">
+          <span class="font-title text-title-sm text-on-surface tabular-nums" data-design-text-token="title-sm">24 of 50 units completed</span>
+          <a href="#review" class="font-label text-label-lg text-primary hover:underline" data-design-text-token="label-lg">Review Units</a>
+        </div>
+      </article>
+
+      <!-- 2. Stat Tiles with trend line -->
+      <section class="flex flex-col gap-2.5">
+        <article class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Daily Streak</span>
+            <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">14 days</span>
+            <span class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+2 days vs last week • of 30 days</span>
+          </div>
+          <svg width="72" height="32" viewBox="0 0 72 32" fill="none" aria-hidden="true">
+            <polyline points="2,26 16,22 30,24 44,14 58,12 70,6" stroke="#006E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </article>
+
+        <article class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Learned Words</span>
+            <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">340</span>
+            <span class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+45 vs last week • of 500 words</span>
+          </div>
+          <svg width="72" height="32" viewBox="0 0 72 32" fill="none" aria-hidden="true">
+            <polyline points="2,28 16,24 30,19 44,15 58,9 70,4" stroke="#006E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </article>
+
+        <article class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Curriculum</span>
+            <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Level 3</span>
+            <span class="font-body text-body-sm text-tertiary tabular-nums" data-design-text-token="body-sm">12 units completed • of 50 units</span>
+          </div>
+          <svg width="72" height="32" viewBox="0 0 72 32" fill="none" aria-hidden="true">
+            <polyline points="2,24 16,24 30,18 44,18 58,12 70,10" stroke="#3B6381" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </article>
+      </section>
+
+      <!-- 3. Chart: Weekly Vocabulary Acquisition (3 series) -->
+      <section class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex flex-col gap-4">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Weekly Vocabulary Acquisition</h2>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Last 7 days ending Dec 2</p>
+        </div>
+
+        <!-- Stacked Bar Chart -->
+        <div class="flex items-end justify-between gap-2 h-36 pt-2 px-1 border-b border-outline-variant">
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 50%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Nov 26</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 68%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">27</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 60%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">28</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 82%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">29</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 75%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">30</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 92%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Dec 1</span>
+          </div>
+          <div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+            <div class="w-full max-w-6 flex flex-col rounded-t-sm overflow-hidden" style="height: 86%;">
+              <div class="bg-tertiary-container flex-1"></div>
+              <div class="bg-tertiary flex-1"></div>
+              <div class="bg-primary flex-[2]"></div>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">2</span>
+          </div>
+        </div>
+
+        <!-- Legend: 3 series -->
+        <div class="flex flex-wrap items-center gap-3 font-body text-body-sm text-on-surface-variant">
+          <span class="flex items-center gap-1.5" data-design-text-token="body-sm"><span class="w-2.5 h-2.5 rounded-full bg-primary inline-block"></span>Subjunctive Mood</span>
+          <span class="flex items-center gap-1.5" data-design-text-token="body-sm"><span class="w-2.5 h-2.5 rounded-full bg-tertiary inline-block"></span>Past Preterite</span>
+          <span class="flex items-center gap-1.5" data-design-text-token="body-sm"><span class="w-2.5 h-2.5 rounded-full bg-tertiary-container inline-block"></span>Conditional Tense</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md h-20 bg-surface-container border-t border-outline-variant/60 px-2 flex items-center justify-around z-30">
+      <a href="#learn" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">school</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Learn</span>
+      </a>
+      <a href="#stats" aria-current="page" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-secondary-container">
+        <span class="w-16 h-8 rounded-full bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-2xl text-on-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bar_chart</span></span>
+        <span class="font-label text-label-md font-medium" data-design-text-token="label-md">Stats</span>
+      </a>
+      <a href="#tutor" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">forum</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Tutor</span>
+      </a>
+      <a href="#pro" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">workspace_premium</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Pro</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">person</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

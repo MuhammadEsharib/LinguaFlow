@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: linguaflow
+    runtime: node
+    region: oregon
+    plan: starter
+    buildCommand: bun install --frozen-lockfile && bun run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 26.15.0
+      - key: LINGUAFLOW_DB_PATH
+        value: /var/data/linguaflow.sqlite
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+    disk:
+      name: linguaflow-data
+      mountPath: /var/data
+      sizeGB: 1

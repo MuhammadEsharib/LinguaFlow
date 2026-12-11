@@ -1,0 +1,6 @@
+{
+  "name": "LinguaFlow",
+  "description": "Interactive Spanish language learning companion with AI tutor Mateo, adaptive daily lessons, vocabulary analytics, and audio pronunciation coaching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

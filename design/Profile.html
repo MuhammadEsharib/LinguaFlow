@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — LinguaFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca48e90ce635225===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006E63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#91F9E9',
+        'on-primary-container': '#00201C',
+        'secondary-container': '#C3EDE5',
+        'on-secondary-container': '#0B201C',
+        'tertiary': '#3B6381',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#CBE5FF',
+        'on-tertiary-container': '#001E30',
+        'surface': '#EEFDFA',
+        'surface-container-low': '#E8F7F4',
+        'surface-container': '#E2F2EF',
+        'surface-container-high': '#DCECE9',
+        'surface-container-highest': '#D6E6E3',
+        'on-surface': '#131E1C',
+        'on-surface-variant': '#3A4B48',
+        'outline': '#6E7F7B',
+        'outline-variant': '#B8CCC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-sm-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.05, 0.7, 0.1, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 0.8, 0.15)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col">
+    <!-- App Bar -->
+    <header class="sticky top-0 z-20 bg-surface px-4 py-3.5 flex items-center justify-between border-b border-outline-variant/40">
+      <h1 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Profile</h1>
+    </header>
+
+    <main class="flex-1 px-4 pt-5 pb-24 flex flex-col gap-6">
+      <!-- 1. Detail Header -->
+      <section class="flex flex-col items-center text-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsD7OJKTNXu6ofp1d9mvbepdJLxHP4TuAwU4623u9W8xGf4Xw4c4PnNzzYg2osvdW3TFTTKokaIFer1KNWxz-IcwPqFe606q6oRpsD5GpIxipijGSdO7dhcrmvOr37Tqkwg0YW3jOjvZsAwt423IRad98et2K-P3ZAEpvP2LdD_U6IYhT7i80AVOfESIjoLZTjQyYTRjD4EFWDx2V853PY-oNQOlrHP_rxEZK4kSw7h-aFojs" alt="Elena" class="w-20 h-20 rounded-full object-cover border-2 border-primary-container shadow-sm" data-stitch-original-src="75b82344e250f456===../../images/avatar_elena.jpg">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Elena</h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Spanish Level 3 Learner</p>
+        </div>
+
+        <div class="w-full grid grid-cols-3 gap-2 py-1">
+          <div class="flex flex-col items-center">
+            <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">14</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Streak</span>
+          </div>
+          <div class="flex flex-col items-center border-x border-outline-variant/60">
+            <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">340</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Words</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">50</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Units</span>
+          </div>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Edit Profile</span>
+        </button>
+      </section>
+
+      <!-- 2. Stat Tiles -->
+      <section class="grid grid-cols-3 gap-2.5 items-stretch">
+        <article class="rounded-md bg-surface-container-low border border-outline-variant/60 p-3 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Daily Streak</span>
+          <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">14 days</span>
+        </article>
+        <article class="rounded-md bg-surface-container-low border border-outline-variant/60 p-3 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Vocabulary</span>
+          <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">340 words</span>
+        </article>
+        <article class="rounded-md bg-surface-container-low border border-outline-variant/60 p-3 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Accuracy</span>
+          <span class="font-title text-title-md text-primary tabular-nums" data-design-text-token="title-md">92%</span>
+        </article>
+      </section>
+
+      <!-- 3. List: Earned Badges -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Earned Badges</h2>
+        <div class="flex flex-col gap-2">
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">local_fire_department</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">14-Day Streak</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Consistent daily learning • Earned Dec 2, 2026</span>
+              </div>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-sm inline-flex items-center shrink-0" data-design-text-token="label-sm">Tier 2</span>
+          </div>
+
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">menu_book</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Vocabulary Master</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Learned 300 Spanish words • Earned Nov 28, 2026</span>
+              </div>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-sm inline-flex items-center shrink-0" data-design-text-token="label-sm">Tier 3</span>
+          </div>
+
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">verified</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Grammar Ace</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed subjunctive mood unit • Earned Nov 20, 2026</span>
+              </div>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-sm inline-flex items-center shrink-0" data-design-text-token="label-sm">Tier 1</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. List: Streak History -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Streak History</h2>
+        <div class="rounded-md bg-surface-container-low border border-outline-variant divide-y divide-outline-variant/60">
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Day 14 Active</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed 3 Spanish Level 3 lessons • Dec 2, 2026</span>
+            </div>
+            <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">30 min</span>
+          </div>
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Day 13 Active</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed 3 Spanish Level 3 lessons • Dec 1, 2026</span>
+            </div>
+            <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">25 min</span>
+          </div>
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Day 12 Active</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed 3 Spanish Level 3 lessons • Nov 30, 2026</span>
+            </div>
+            <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">28 min</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Achievements & Milestones -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Achievements &amp; Milestones</h2>
+        <div class="flex flex-col gap-2">
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Polyglot Challenger</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed 50 diverse speaking exercises • Unlocked Dec 1, 2026 • Level 2</span>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center tabular-nums" data-design-text-token="label-sm">100%</span>
+          </div>
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Night Owl Scholar</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Completed 10 late-night study sessions • Unlocked Nov 25, 2026 • Level 1</span>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center tabular-nums" data-design-text-token="label-sm">100%</span>
+          </div>
+          <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Speed Learner</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Finished a unit in under 10 minutes • Unlocked Nov 18, 2026 • Level 3</span>
+            </div>
+            <span class="h-6 px-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center tabular-nums" data-design-text-token="label-sm">100%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Activity Timeline -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recent Activity</h2>
+        <div class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex flex-col gap-3">
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Elena completed unit Travel &amp; Transportation</span>
+            <span class="font-label text-label-sm text-on-surface-variant shrink-0" data-design-text-token="label-sm">2h ago</span>
+          </div>
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Mateo reviewed conversation Restaurant Ordering Dialog</span>
+            <span class="font-label text-label-sm text-on-surface-variant shrink-0" data-design-text-token="label-sm">5h ago</span>
+          </div>
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Elena unlocked badge 14-Day Streak</span>
+            <span class="font-label text-label-sm text-on-surface-variant shrink-0" data-design-text-token="label-sm">1d ago</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Property List: Personal Goals -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Personal Goals</h2>
+        <div class="rounded-md bg-surface-container-low border border-outline-variant divide-y divide-outline-variant/60">
+          <div class="px-4 py-3 flex items-center justify-between"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Target Proficiency</span><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Spanish Level 3</span></div>
+          <div class="px-4 py-3 flex items-center justify-between"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Daily Lesson Goal</span><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">3 lessons per day</span></div>
+          <div class="px-4 py-3 flex items-center justify-between"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Reminder Schedule</span><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Daily at 7:00 PM</span></div>
+          <div class="px-4 py-3 flex items-center justify-between"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Current Subscription</span><span class="font-title text-title-sm text-primary" data-design-text-token="title-sm">Free Tier</span></div>
+          <div class="px-4 py-3 flex items-center justify-between"><span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">AI Assistant</span><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Mateo</span></div>
+        </div>
+      </section>
+
+      <!-- 8. Settings Group -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Quick Preferences</h2>
+        <div class="rounded-md bg-surface-container-low border border-outline-variant divide-y divide-outline-variant/60">
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col"><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Audio Voice</span><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Standard cadence and pronunciation</span></div>
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Native speaker</span>
+          </div>
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col"><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Audio Speed</span><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Standard playback rate</span></div>
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Normal speed</span>
+          </div>
+          <div class="px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col"><span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Daily Reminders</span><span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Push notifications at 7:00 PM</span></div>
+            <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">notifications_active</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md h-20 bg-surface-container border-t border-outline-variant/60 px-2 flex items-center justify-around z-30">
+      <a href="#learn" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">school</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Learn</span>
+      </a>
+      <a href="#stats" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">bar_chart</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Stats</span>
+      </a>
+      <a href="#tutor" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">forum</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Tutor</span>
+      </a>
+      <a href="#pro" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-2xl" aria-hidden="true">workspace_premium</span></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Pro</span>
+      </a>
+      <a href="#profile" aria-current="page" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-secondary-container">
+        <span class="w-16 h-8 rounded-full bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-2xl text-on-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span></span>
+        <span class="font-label text-label-md font-medium" data-design-text-token="label-md">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

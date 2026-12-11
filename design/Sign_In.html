@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — LinguaFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca48e90ce635225===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006E63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#91F9E9',
+        'on-primary-container': '#00201C',
+        'secondary-container': '#C3EDE5',
+        'on-secondary-container': '#0B201C',
+        'tertiary': '#3B6381',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#CBE5FF',
+        'on-tertiary-container': '#001E30',
+        'surface': '#EEFDFA',
+        'surface-container-low': '#E8F7F4',
+        'surface-container': '#E2F2EF',
+        'surface-container-high': '#DCECE9',
+        'surface-container-highest': '#D6E6E3',
+        'on-surface': '#131E1C',
+        'on-surface-variant': '#3A4B48',
+        'outline': '#6E7F7B',
+        'outline-variant': '#B8CCC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-sm-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.05, 0.7, 0.1, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 0.8, 0.15)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col justify-between px-4 py-8">
+    <!-- Top Brand & Badge -->
+    <header class="flex flex-col items-center gap-4 pt-4">
+      <div class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-md bg-primary flex items-center justify-center text-on-primary shadow-sm">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">translate</span>
+        </div>
+        <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">LinguaFlow</span>
+      </div>
+
+      <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 h-8 px-3 rounded-sm bg-primary-container text-on-primary-container font-label text-label-md">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">school</span>
+        <span data-design-text-token="label-md">Level 3 Spanish</span>
+      </span>
+    </header>
+
+    <!-- Auth Form -->
+    <main class="flex flex-col gap-6 my-auto py-6">
+      <div class="flex flex-col items-center text-center gap-2">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsD7OJKTNXu6ofp1d9mvbepdJLxHP4TuAwU4623u9W8xGf4Xw4c4PnNzzYg2osvdW3TFTTKokaIFer1KNWxz-IcwPqFe606q6oRpsD5GpIxipijGSdO7dhcrmvOr37Tqkwg0YW3jOjvZsAwt423IRad98et2K-P3ZAEpvP2LdD_U6IYhT7i80AVOfESIjoLZTjQyYTRjD4EFWDx2V853PY-oNQOlrHP_rxEZK4kSw7h-aFojs" alt="Elena&#39;s profile photo" class="w-16 h-16 rounded-full object-cover border-2 border-primary-container shadow-sm" data-stitch-original-src="75b82344e250f456===../../images/avatar_elena.jpg">
+        <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Welcome back, Elena</h1>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Continue your daily language streak</p>
+      </div>
+
+      <!-- Social Providers -->
+      <div class="flex flex-col gap-3">
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2.5 h-10 px-6 rounded-full border border-outline bg-surface-container-low text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">account_circle</span>
+          <span data-design-text-token="label-lg">Continue with Google</span>
+        </button>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2.5 h-10 px-6 rounded-full border border-outline bg-surface-container-low text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-lg text-on-surface" aria-hidden="true">phone_iphone</span>
+          <span data-design-text-token="label-lg">Continue with Apple</span>
+        </button>
+      </div>
+
+      <!-- Divider -->
+      <div class="flex items-center gap-3">
+        <div class="h-px flex-1 bg-outline-variant"></div>
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">or</span>
+        <div class="h-px flex-1 bg-outline-variant"></div>
+      </div>
+
+      <!-- Email & Password Form -->
+      <form class="flex flex-col gap-4" onsubmit="return false;">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Email address</span>
+          <input type="email" placeholder="name@example.com" autocomplete="email" class="h-14 w-full rounded-xs border border-outline bg-surface px-4 font-body text-body-lg text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="w-full flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Password</span>
+          <div class="relative flex items-center">
+            <input type="password" placeholder="••••••••" autocomplete="current-password" class="h-14 w-full rounded-xs border border-outline bg-surface pl-4 pr-12 font-body text-body-lg text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            <button type="button" aria-label="Toggle password visibility" class="absolute right-3 inline-flex items-center justify-center w-9 h-9 rounded-full text-on-surface-variant hover:bg-surface-container">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex justify-end">
+          <a href="#forgot-password" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">Forgot your password?</a>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90 active:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span data-design-text-token="label-lg">Sign in</span>
+        </button>
+      </form>
+    </main>
+
+    <!-- Footer Link -->
+    <footer class="text-center pb-2">
+      <a href="#create-account" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">
+        New here? <span class="font-label text-label-lg text-primary">Create an account</span>
+      </a>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro — LinguaFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca48e90ce635225===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006E63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#91F9E9',
+        'on-primary-container': '#00201C',
+        'secondary-container': '#C3EDE5',
+        'on-secondary-container': '#0B201C',
+        'tertiary': '#3B6381',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#CBE5FF',
+        'on-tertiary-container': '#001E30',
+        'surface': '#EEFDFA',
+        'surface-container-low': '#E8F7F4',
+        'surface-container': '#E2F2EF',
+        'surface-container-high': '#DCECE9',
+        'surface-container-highest': '#D6E6E3',
+        'on-surface': '#131E1C',
+        'on-surface-variant': '#3A4B48',
+        'outline': '#6E7F7B',
+        'outline-variant': '#B8CCC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-sm-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.05, 0.7, 0.1, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 0.8, 0.15)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col">
+    <!-- Top Nav Bar -->
+    <header class="sticky top-0 z-20 bg-surface px-4 py-3 flex items-center justify-between border-b border-outline-variant/50">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary text-xl" aria-hidden="true">translate</span>
+        <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">LinguaFlow</span>
+      </div>
+      <nav aria-label="Marketing Navigation" class="flex items-center gap-3">
+        <a href="#learn" class="font-label text-label-md text-on-surface-variant hover:text-primary" data-design-text-token="label-md">Learn</a>
+        <a href="#mateo" class="font-label text-label-md text-on-surface-variant hover:text-primary" data-design-text-token="label-md">Mateo</a>
+        <a href="#progress" class="font-label text-label-md text-on-surface-variant hover:text-primary" data-design-text-token="label-md">Progress</a>
+        <a href="#pro" aria-current="page" class="font-label text-label-md text-primary font-medium" data-design-text-token="label-md">Pro</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-4 pt-4 pb-10 flex flex-col gap-6">
+      <!-- 1. Banner -->
+      <section class="rounded-md bg-primary-container text-on-primary-container p-4 flex flex-col gap-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">celebration</span>
+          <h2 class="font-title text-title-md" data-design-text-token="title-md">Holiday Special</h2>
+        </div>
+        <p class="font-body text-body-md text-pretty" data-design-text-token="body-md">Save 40 percent on annual plans this December. Offer ends soon.</p>
+        <div>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity">
+            <span data-design-text-token="label-lg">Claim discount</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. Hero -->
+      <section class="flex flex-col gap-3 text-center items-center py-2">
+        <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Master Spanish Without Limits</h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Unlock offline mode, unlimited chats with Mateo, and complete Level 3 mastery.</p>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity">
+          <span data-design-text-token="label-lg">Start Free Trial</span>
+        </button>
+      </section>
+
+      <!-- 3. Pricing Tiers -->
+      <section class="flex flex-col gap-4">
+        <!-- Billing Toggle Chips -->
+        <div class="flex items-center justify-center gap-2">
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center h-8 px-3 rounded-sm border border-outline-variant bg-transparent text-on-surface-variant font-label text-label-md">
+            <span data-design-text-token="label-md">Monthly</span>
+          </button>
+          <button data-component-id="chip-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center justify-center h-8 px-3 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-md">
+            <span data-design-text-token="label-md">Yearly (Save 30%)</span>
+          </button>
+        </div>
+
+        <!-- Tier: Free -->
+        <article class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Free</h3>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Current plan</span>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">$0</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">/mo</span>
+          </div>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface-variant">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">3 lessons per day</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Daily streak tracking</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Community forum</span></li>
+          </ul>
+          <button data-component-id="button-outlined" data-component-type="button" data-component-variant="tertiary" type="button" class="w-full inline-flex items-center justify-center h-10 px-6 rounded-full border border-outline text-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Current Plan</span>
+          </button>
+        </article>
+
+        <!-- Tier: Pro Monthly -->
+        <article class="rounded-md bg-surface-container p-4 border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Pro Monthly</h3>
+            <span class="h-6 px-2.5 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">Popular</span>
+          </div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">$12</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">/mo • billed monthly</span>
+          </div>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Unlimited daily lessons</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Offline mode</span></li>
+            <li class="flex items-center justify-between gap-2">
+              <span class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Unlimited chat with Mateo</span></span>
+              <span class="h-5 px-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">Popular</span>
+            </li>
+          </ul>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">Upgrade to Pro</span>
+          </button>
+        </article>
+
+        <!-- Tier: Pro Annual -->
+        <article class="rounded-md bg-surface-container-low border-2 border-primary p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Pro Annual</h3>
+            <span class="h-6 px-2.5 rounded-sm bg-primary text-on-primary font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">Best Value</span>
+          </div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">$99</span>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">/yr • billed annually ($8.25/mo)</span>
+          </div>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">All Pro features</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Priority AI tutor responses</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-lg text-primary" aria-hidden="true">check</span><span data-design-text-token="body-md">Advanced grammar drills</span></li>
+          </ul>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">Go Annual</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- 4. Accordion: Frequently Asked Questions -->
+      <section class="flex flex-col gap-2.5">
+        <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Frequently Asked Questions</h2>
+        <details class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 group">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-sm text-on-surface" data-design-text-token="title-sm">
+            <span>How does Mateo help me learn Spanish?</span>
+            <span class="material-symbols-outlined text-xl text-on-surface-variant" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="pt-2 font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Mateo adapts to Spanish Level 3, correcting grammar in real time and guiding natural conversations.</p>
+        </details>
+        <details class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 group">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-sm text-on-surface" data-design-text-token="title-sm">
+            <span>Can I use LinguaFlow offline?</span>
+            <span class="material-symbols-outlined text-xl text-on-surface-variant" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="pt-2 font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Pro members can download Level 3 vocabulary packs and audio lessons for offline study anywhere.</p>
+        </details>
+        <details class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 group">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-sm text-on-surface" data-design-text-token="title-sm">
+            <span>Can I switch from Free to Pro anytime?</span>
+            <span class="material-symbols-outlined text-xl text-on-surface-variant" aria-hidden="true">expand_more</span>
+          </summary>
+          <p class="pt-2 font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Yes. Upgrade or cancel anytime in App Preferences with zero cancellation fees.</p>
+        </details>
+      </section>
+
+      <!-- 5. Closing Call to Action -->
+      <section class="rounded-md bg-surface-container p-5 text-center flex flex-col items-center gap-3">
+        <h2 class="font-title text-title-lg text-on-surface text-balance" data-design-text-token="title-lg">Ready to accelerate your Spanish?</h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">No credit card required for your 7-day trial. Cancel anytime.</p>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Start 7-Day Free Trial</span>
+        </button>
+      </section>
+
+      <!-- 6. Footer -->
+      <footer class="border-t border-outline-variant pt-5 flex flex-col gap-4 text-on-surface-variant">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Curriculum</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Spanish Level 3</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">50 Units</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Proficiency Levels</span>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Account</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Elena</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">14-Day Streak</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Settings</span>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-center pt-2" data-design-text-token="body-sm">2026 LinguaFlow Inc. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+
+</body></html>

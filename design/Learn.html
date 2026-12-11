@@ -1,0 +1,339 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn — LinguaFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dca48e90ce635225===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006E63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#91F9E9',
+        'on-primary-container': '#00201C',
+        'secondary-container': '#C3EDE5',
+        'on-secondary-container': '#0B201C',
+        'tertiary': '#3B6381',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#CBE5FF',
+        'on-tertiary-container': '#001E30',
+        'surface': '#EEFDFA',
+        'surface-container-low': '#E8F7F4',
+        'surface-container': '#E2F2EF',
+        'surface-container-high': '#DCECE9',
+        'surface-container-highest': '#D6E6E3',
+        'on-surface': '#131E1C',
+        'on-surface-variant': '#3A4B48',
+        'outline': '#6E7F7B',
+        'outline-variant': '#B8CCC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-sm-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.05, 0.7, 0.1, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 0.8, 0.15)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col">
+    <!-- App Bar -->
+    <header class="sticky top-0 z-20 bg-surface px-4 py-3 flex items-center justify-between border-b border-outline-variant/40">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsD7OJKTNXu6ofp1d9mvbepdJLxHP4TuAwU4623u9W8xGf4Xw4c4PnNzzYg2osvdW3TFTTKokaIFer1KNWxz-IcwPqFe606q6oRpsD5GpIxipijGSdO7dhcrmvOr37Tqkwg0YW3jOjvZsAwt423IRad98et2K-P3ZAEpvP2LdD_U6IYhT7i80AVOfESIjoLZTjQyYTRjD4EFWDx2V853PY-oNQOlrHP_rxEZK4kSw7h-aFojs" alt="Elena" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-stitch-original-src="75b82344e250f456===../../images/avatar_elena.jpg">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">LinguaFlow • Good morning</span>
+          <h1 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Elena</h1>
+        </div>
+      </div>
+      <div class="flex items-center gap-1">
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" aria-label="Streak" class="inline-flex items-center justify-center gap-1 h-8 px-3 rounded-sm bg-primary-container text-on-primary-container hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">14</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface-variant hover:bg-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">notifications</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 pt-4 pb-24 flex flex-col gap-6">
+      <!-- 1. Status Card: AI Tutor Session -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-surface-container p-4 flex flex-col gap-3">
+        <header class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-RIiIN4dGcxonh6lAVaGAEcGS1VgqMMr9u4XZxaKLdey73Rgmyp4SAPbSKmJDdzGTyiVotNQMfxsNcF8LVyHcVTUbRqCrhUl_MygLfcGgh9hFBK1HtdxRFXAjSF-zTghKI433DNt2cloI2O9xR13VEHNCXWGG4ytJ56Hvk1QQS9RLOxITd6iQb0bmWPnqkIYH11a3a7CZFMHRiQDYT4WrzDTAhuH7u0s6IKHQhPuesXZn1WA2" alt="Mateo AI Tutor" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-stitch-original-src="8bf57cb0d5dadff3===../../images/avatar_mateo.jpg">
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">AI Tutor Session</span>
+              <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Conversation with Mateo</h2>
+            </div>
+          </div>
+        </header>
+        <div class="flex flex-col gap-1">
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Practice subjunctive moods and travel scenarios</p>
+          <p class="font-body text-body-sm text-tertiary" data-design-text-token="body-sm">Free tier: 1 of 3 daily lessons remaining</p>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div class="rounded-sm bg-surface-container-low px-3 py-2 flex flex-col">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Voice Speed</span>
+            <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Normal</span>
+          </div>
+          <div class="rounded-sm bg-surface-container-low px-3 py-2 flex flex-col">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Voice Engine</span>
+            <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Native</span>
+          </div>
+        </div>
+        <footer class="pt-1">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 h-10 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">chat_bubble</span>
+            <span data-design-text-token="label-lg">Start Chat</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- 2. Carousel: Recommended for Elena -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recommended for Elena</h2>
+          <button type="button" class="font-label text-label-lg text-primary hover:underline" data-design-text-token="label-lg">Browse Units</button>
+        </div>
+
+        <div class="flex gap-3 overflow-x-auto pb-1 snap-x snap-mandatory">
+          <!-- Slide 1 -->
+          <article class="snap-start shrink-0 w-72 rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col">
+            <div class="relative h-32 w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrClCPLSKnSYpdXzQ4LiD7ukQJUC8afpBs9cFZMJV0dWUFeZusn38gjv2BUdnsPsl39DMpEpeAEZ7dOIQE0my988i84xQ_5XwXmrRX-DM5rK01ygxXaKjh91ckKUVU0ele_FYEXgZj584MGSEBbJYQyYKI8_q-eVS6fm2NWZBgwmxzTqchVvpNwSo5uFeB0KgpeH6NWlbtgc71XqWTOpPM7dNDAlFXNxco3gHDN728iptbe3iimgB9NGL_0u" alt="Subjunctive Mood" class="w-full h-full object-cover" data-stitch-original-src="790c61fa7bdedefa===../../images/lesson_subjunctive.jpg">
+              <span class="absolute top-2.5 left-2.5 h-6 px-2.5 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">Popular</span>
+            </div>
+            <div class="p-3.5 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Subjunctive Mood</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Unit 28 • Level 3</p>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="snap-start shrink-0 w-72 rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col">
+            <div class="relative h-32 w-full bg-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-4xl text-primary" aria-hidden="true">medical_services</span>
+              <span class="absolute top-2.5 left-2.5 h-6 px-2.5 rounded-sm bg-tertiary text-on-tertiary font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">New</span>
+            </div>
+            <div class="p-3.5 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Medical &amp; Health</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Unit 35 • Level 3</p>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="snap-start shrink-0 w-72 rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col opacity-80">
+            <div class="relative h-32 w-full bg-surface-container-high flex items-center justify-center">
+              <span class="material-symbols-outlined text-4xl text-on-surface-variant" aria-hidden="true">lock</span>
+              <span class="absolute top-2.5 left-2.5 h-6 px-2.5 rounded-sm bg-surface-container-highest text-on-surface-variant font-label text-label-sm inline-flex items-center" data-design-text-token="label-sm">Locked</span>
+            </div>
+            <div class="p-3.5 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Business Spanish</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Unit 42 • Level 4</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Page Dots -->
+        <div class="flex items-center justify-center gap-1.5">
+          <span class="w-4 h-1.5 rounded-full bg-primary"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+        </div>
+      </section>
+
+      <!-- 3. Stat Tiles -->
+      <section class="grid grid-cols-2 gap-3 items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container-low border border-outline-variant/60 p-3.5 flex flex-col justify-between gap-2.5">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Daily Streak</span>
+            <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">14 Days</span>
+            <span class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+1 day vs yesterday</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between font-label text-label-sm text-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-sm">of 30 days</span>
+              <span data-design-text-token="label-sm">46%</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+              <div class="h-full bg-primary rounded-full" style="width: 46%;"></div>
+            </div>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container-low border border-outline-variant/60 p-3.5 flex flex-col justify-between gap-2.5">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Words Learned</span>
+            <span class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">340</span>
+            <span class="font-body text-body-sm text-primary tabular-nums" data-design-text-token="body-sm">+12 vs yesterday</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between font-label text-label-sm text-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-sm">of 500 words</span>
+              <span data-design-text-token="label-sm">68%</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+              <div class="h-full bg-tertiary rounded-full" style="width: 68%;"></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 4. Daily Lessons List -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Daily Lessons</h2>
+            <span class="h-6 px-2 rounded-sm bg-secondary-container text-on-secondary-container font-label text-label-sm inline-flex items-center tabular-nums" data-design-text-token="label-sm">3 of 3</span>
+          </div>
+          <button type="button" class="font-label text-label-lg text-primary hover:underline" data-design-text-token="label-lg">View All</button>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <!-- Lesson 1 -->
+          <a href="#lesson-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center gap-3 hover:bg-surface-container transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">El Aeropuerto y Aduana</h3>
+                <span class="font-label text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">100%</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Vocabulary • Practical Travel • 12 new words • 8 min • Normal speed</p>
+            </div>
+          </a>
+
+          <!-- Lesson 2 -->
+          <a href="#lesson-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center gap-3 hover:bg-surface-container transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Gastronomía Regional</h3>
+                <span class="font-label text-label-sm text-tertiary tabular-nums" data-design-text-token="label-sm">65%</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Listening • Food &amp; Culture • 15 new words • 10 min • Normal speed</p>
+            </div>
+          </a>
+
+          <!-- Lesson 3 -->
+          <a href="#lesson-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container-low border border-outline-variant p-3.5 flex items-center gap-3 hover:bg-surface-container transition-colors duration-state-change">
+            <div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">Cuentos Folclóricos</h3>
+                <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">0%</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Reading • Intermediate Narrative • 10 new words • 12 min • Normal speed</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md h-20 bg-surface-container border-t border-outline-variant/60 px-2 flex items-center justify-around z-30">
+      <a href="#learn" aria-current="page" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-secondary-container">
+        <span class="w-16 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl text-on-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+        </span>
+        <span class="font-label text-label-md font-medium" data-design-text-token="label-md">Learn</span>
+      </a>
+      <a href="#stats" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">bar_chart</span>
+        </span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Stats</span>
+      </a>
+      <a href="#tutor" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">forum</span>
+        </span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Tutor</span>
+      </a>
+      <a href="#pro" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">workspace_premium</span>
+        </span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Pro</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center justify-center gap-1 flex-1 py-2 text-on-surface-variant hover:text-on-surface">
+        <span class="w-16 h-8 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">person</span>
+        </span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>
