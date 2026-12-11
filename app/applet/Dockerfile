@@ -1,0 +1,18 @@
+FROM node:22-alpine
+
+WORKDIR /app
+
+COPY package.json bun.lock ./
+RUN npm install -g bun
+RUN bun install --frozen-lockfile
+
+COPY . .
+RUN bun run build
+
+ENV NODE_ENV=production
+ENV PORT=3000
+ENV LINGUAFLOW_DB_PATH=/var/data/linguaflow.sqlite
+
+EXPOSE 3000
+
+CMD ["node", "server.ts"]
